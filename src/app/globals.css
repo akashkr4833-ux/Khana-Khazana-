@@ -118,5 +118,13 @@
   }
   body {
     @apply bg-background text-foreground;
+    zoom: 0.8;
+  }
+  @supports not (zoom: 1) {
+    body {
+      transform: scale(0.8);
+      transform-origin: top center;
+      width: calc(100% / 0.8);
+    }
   }
 }
